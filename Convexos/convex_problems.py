@@ -10,7 +10,7 @@ Uso no terminal:
 """
 
 import argparse, os, time
-import bz2, io, lzma, shutil, urllib.request
+import bz2, lzma, io, shutil, urllib.request
 
 import numpy as np
 import torch
@@ -34,7 +34,7 @@ DATASETS = {  # só o arquivo de treino de cada conjunto
     "usps": "usps.bz2",
     "vehicle": "vehicle.scale",
     "vowel": "vowel.scale",
-    "wine": "wine.scale",
+    "wine": "wine.scale"
 }
 
 def download(url, dest):
