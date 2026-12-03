@@ -94,7 +94,7 @@ def train_one_run(X, y, n_classes, optimizer_kind, lr, epochs, batch_size, devic
 
     model = LogisticRegression(X.shape[1], n_classes).to(device)
     optimizer = make_optimizer(optimizer_kind, model.parameters(), lr, d0=d0)
-    scheduler = torch.optim.lr_scheduler.MultiStepLR(optimizer, milestones=[60, 80, 95], gamma=0.1)  # marcos da seção 7.1 do artigo
+    scheduler = torch.optim.lr_scheduler.MultiStepLR(optimizer, milestones=[60, 80, 95], gamma=0.1) 
     criterion = nn.CrossEntropyLoss()
 
     X_t = torch.from_numpy(X).to(device)
